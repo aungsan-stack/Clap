@@ -13,7 +13,7 @@ MAX_DUR = 0.30       # ...and no longer than this
 MIN_GAP = 0.25       # minimum time between claps
 QUIET_AFTER = 0.6    # silence needed after the last clap before opening
 MIN_BRIGHT = 0.4     # brightness: claps are high, coughs/voice are low
-SHOW = True          # print spikes so you can tune
+SHOW = False          # print spikes so you can tune
 
 BRAVE = r"C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe"
 
